@@ -1,0 +1,38 @@
+{
+  "partition": "2026-05",
+  "generated_at": "2026-06-29T15:58:57.596465Z",
+  "summary": {
+    "total_trips": 96326,
+    "total_revenue_usd": 2864980.72,
+    "avg_fare_usd": 20.02,
+    "avg_distance_miles": 3.38,
+    "avg_duration_min": 19.86
+  },
+  "top_5_peak_hours": [
+    {
+      "pickup_hour": 18,
+      "total_trips": 8033,
+      "total_revenue_usd": 233833.98
+    },
+    {
+      "pickup_hour": 17,
+      "total_trips": 7502,
+      "total_revenue_usd": 230840.63
+    },
+    {
+      "pickup_hour": 16,
+      "total_trips": 6919,
+      "total_revenue_usd": 225724.67
+    },
+    {
+      "pickup_hour": 19,
+      "total_trips": 6787,
+      "total_revenue_usd": 198150.15
+    },
+    {
+      "pickup_hour": 15,
+      "total_trips": 6592,
+      "total_revenue_usd": 203705.59
+    }
+  ]
+}

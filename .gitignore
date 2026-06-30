@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Airflow
+airflow_home/
+logs/
+
+# SQLite databases
+*.db
+
+# Environment files
+.env
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
